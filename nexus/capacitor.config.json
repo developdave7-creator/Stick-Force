@@ -1,0 +1,10 @@
+{
+  "appId": "com.dtechnexus.stickforce",
+  "appName": "Nexus Stickforce",
+  "webDir": "dist",
+  "backgroundColor": "#05060c",
+  "android": { "allowMixedContent": false, "backgroundColor": "#05060c" },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 1200, "launchAutoHide": true, "backgroundColor": "#05060c", "showSpinner": false, "androidScaleType": "CENTER_CROP" }
+  }
+}
